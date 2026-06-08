@@ -1,0 +1,199 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.1">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;A Very Important Question ❤️&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">*{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-sizing:border-box;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:100vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family:Arial,sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:linear-gradient(135deg,#000,#222);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.container{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h1{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:3rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:40px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.buttons{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:300px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:bold;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition:all .25s ease;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#yesBtn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#2ecc71;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:20px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:24px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#noBtn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#e74c3c;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:20px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hearts{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:fixed;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.heart{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation:floatUp 4s linear forwards;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes floatUp{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>from{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>opacity:1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transform:translateY(0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>to{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>opacity:0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transform:translateY(-500px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>❤️ Will you come with me to the Kanye West concert? ❤️</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="buttons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="yesBtn"&gt;YES ❤️&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="noBtn"&gt;NO 😅&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="hearts" id="hearts"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">const yesBtn = document.getElementById("yesBtn");</p>
+<p class="p1">const noBtn = document.getElementById("noBtn");</p>
+<p class="p2"><br></p>
+<p class="p1">let yesSize = 1;</p>
+<p class="p1">let attempts = 0;</p>
+<p class="p2"><br></p>
+<p class="p1">function moveNoButton() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>attempts++;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const maxX = window.innerWidth - noBtn.offsetWidth;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const maxY = window.innerHeight - noBtn.offsetHeight;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>noBtn.style.left = Math.random() * maxX + "px";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>noBtn.style.top = Math.random() * maxY + "px";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>yesSize += 0.25;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>yesBtn.style.transform = `scale(${yesSize})`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const messages = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"Are you sure? 🥺",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"Think again 😏",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"Come on 😭",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"It'll be legendary 🎤",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"You know you want to 😌",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"Last chance 👀",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"Just press YES ❤️"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (attempts &lt;= messages.length) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelector("h1").innerHTML =</p>
+<p class="p1"><span class="Apple-converted-space">            </span>messages[attempts - 1];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">noBtn.addEventListener("mouseover", moveNoButton);</p>
+<p class="p1">noBtn.addEventListener("touchstart", moveNoButton);</p>
+<p class="p2"><br></p>
+<p class="p1">yesBtn.addEventListener("click", () =&gt; {</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.body.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="</p>
+<p class="p1"><span class="Apple-converted-space">        </span>height:100vh;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-direction:column;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background:black;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 style="font-size:4rem;"&gt;🎉 SHE SAID YES 🎉&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 style="margin-top:20px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Kanye concert date confirmed ❤️</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p style="margin-top:15px;font-size:1.2rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Best decision ever.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>setInterval(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const heart = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.className = "heart";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.innerHTML = "❤️";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.style.left = Math.random() * window.innerWidth + "px";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.style.top = window.innerHeight + "px";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.style.fontSize = (20 + Math.random()*50) + "px";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.body.appendChild(heart);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; heart.remove(), 4000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, 150);</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">moveNoButton();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
